@@ -1,0 +1,83 @@
+.admin-panel-container {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 28px 30px;
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    background-color: var(--bg-surface);
+    box-shadow: var(--shadow-card);
+}
+
+.admin-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.admin-panel-header h2 {
+    margin: 0 0 4px 0;
+    font-size: 1.45rem;
+    color: var(--text-primary);
+}
+
+.admin-panel-login {
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+}
+
+.admin-logout-btn {
+    padding: 8px 14px;
+    border: 1px solid var(--border-default);
+    border-radius: 9px;
+    background-color: var(--bg-elevated);
+    color: var(--text-primary);
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.admin-logout-btn:hover {
+    background-color: var(--bg-hover);
+    border-color: var(--border-strong);
+}
+
+.admin-panel-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+}
+
+.admin-panel-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    border-radius: 12px;
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-default);
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+.admin-panel-link:hover {
+    background-color: var(--bg-hover);
+    border-color: var(--accent-emerald);
+    color: var(--text-primary);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.admin-panel-status {
+    padding: 48px 24px;
+    text-align: center;
+    color: var(--text-secondary);
+}

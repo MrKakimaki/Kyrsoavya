@@ -1,0 +1,172 @@
+.app-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(11, 15, 23, 0.86);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.app-navbar__inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+    min-height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.app-navbar__left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.app-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: -0.02em;
+}
+
+.app-brand:hover {
+    color: var(--text-primary);
+}
+
+.app-brand__dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent-emerald), var(--accent-amber));
+    box-shadow: 0 0 14px rgba(16, 185, 129, 0.65);
+}
+
+.app-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.app-nav__link {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 9px;
+    border: 1px solid transparent;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.app-nav__link:hover {
+    color: var(--text-primary);
+    background: var(--bg-elevated);
+    text-decoration: none;
+}
+
+.app-nav__link--active {
+    color: var(--text-primary);
+    background: var(--accent-glass);
+    border-color: var(--border-strong);
+}
+
+.app-navbar__right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: auto;
+}
+
+.app-account {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 5px 8px 5px 14px;
+    border-radius: 11px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+}
+
+.app-account__meta {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+}
+
+.app-account__role {
+    font-size: 0.72rem;
+    color: var(--accent-emerald-hover);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.app-account__login {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--text-primary);
+    max-width: 170px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.app-account__badge {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.app-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 9px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.16s ease;
+}
+
+.app-btn--primary {
+    background: var(--accent-emerald);
+    color: #06100c;
+}
+
+.app-btn--primary:hover {
+    background: var(--accent-emerald-hover);
+    color: #06100c;
+    text-decoration: none;
+}
+
+.app-btn--ghost {
+    background: var(--bg-elevated);
+    border-color: var(--border-default);
+    color: var(--text-primary);
+    padding: 6px 12px;
+    font-size: 0.84rem;
+}
+
+.app-btn--ghost:hover:not(:disabled) {
+    background: var(--bg-hover);
+    border-color: var(--border-strong);
+    color: var(--text-primary);
+}
+
+.app-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

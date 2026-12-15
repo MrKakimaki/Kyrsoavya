@@ -1,0 +1,430 @@
+.teacher-form-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 28px 30px;
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    background-color: var(--bg-surface);
+    box-shadow: var(--shadow-card);
+}
+
+.teacher-form-container h2 {
+    margin: 0 0 22px 0;
+    font-size: 1.45rem;
+    color: var(--text-primary);
+}
+
+.form-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.form-header-row h2 {
+    margin: 0;
+}
+
+.form-header-row a {
+    color: var(--text-secondary);
+    font-weight: 500;
+    text-decoration: none;
+    padding: 7px 13px;
+    border-radius: 9px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-default);
+    transition: all 0.15s ease;
+}
+
+.form-header-row a:hover {
+    color: var(--text-primary);
+    border-color: var(--border-strong);
+    text-decoration: none;
+}
+
+.teacher-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 640px;
+}
+
+.form-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.form-row > * {
+    flex: 1 1 180px;
+}
+
+.submit-btn {
+    padding: 11px 18px;
+    background-color: var(--accent-emerald);
+    color: #06100c;
+    border: none;
+    border-radius: 10px;
+    font-family: var(--font-display);
+    font-size: 0.94rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.16s ease, transform 0.1s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+    background-color: var(--accent-emerald-hover);
+}
+
+.submit-btn:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.seminar-toggle-group {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.seminar-btn {
+    padding: 6px 11px;
+    border-radius: 8px;
+    border: 1px solid var(--border-default);
+    background-color: var(--bg-elevated);
+    color: var(--text-secondary);
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.seminar-btn:hover:not(:disabled) {
+    color: var(--text-primary);
+    background-color: var(--bg-hover);
+    border-color: var(--border-strong);
+}
+
+.seminar-btn--active-ok {
+    background-color: var(--success-bg);
+    border-color: var(--success-border);
+    color: var(--success-text);
+}
+
+.seminar-btn--active-miss {
+    background-color: var(--danger-bg);
+    border-color: var(--danger-border);
+    color: var(--danger-text);
+}
+
+.seminar-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.disciplines-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 16px;
+}
+
+.group-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 18px 20px;
+    border-radius: 12px;
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-default);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.group-card:hover {
+    transform: translateY(-2px);
+    background-color: var(--bg-hover);
+    border-color: var(--accent-emerald);
+}
+
+.group-card__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 12px;
+    margin: -4px -4px 2px -4px;
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    font-family: var(--font-display);
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.group-card__link:hover {
+    background-color: rgba(16, 185, 129, 0.12);
+    border-color: rgba(16, 185, 129, 0.42);
+    color: var(--accent-emerald-hover);
+    text-decoration: none;
+}
+
+.group-card__arrow {
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    color: var(--text-secondary);
+    transition: transform 0.16s ease, color 0.16s ease;
+}
+
+.group-card:hover .group-card__arrow,
+.group-card__link:hover .group-card__arrow {
+    color: var(--accent-emerald-hover);
+    transform: translateX(3px);
+}
+
+.group-card__meta {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.group-card__meta strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.student-notes-section {
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border-subtle);
+}
+
+.student-notes-section h3 {
+    margin: 0 0 16px 0;
+    font-size: 1.18rem;
+    color: var(--text-primary);
+}
+
+.note-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 720px;
+    margin-bottom: 24px;
+}
+
+.note-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.note-form__label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.note-form__select,
+.note-form__textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border-default);
+    background-color: var(--bg-elevated);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: 0.94rem;
+    line-height: 1.45;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.note-form__textarea {
+    min-height: 88px;
+    resize: vertical;
+}
+
+.note-form__select:focus,
+.note-form__textarea:focus {
+    outline: none;
+    border-color: var(--accent-emerald);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.note-form__textarea::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.75;
+}
+
+.note-form__actions {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.notes-empty {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.notes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 720px;
+}
+
+.note-card {
+    padding: 14px 18px;
+    border-radius: 12px;
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-default);
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.note-card:hover {
+    border-color: var(--border-strong);
+}
+
+.note-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.note-card__meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+}
+
+.note-card__discipline {
+    padding: 2px 8px;
+    border-radius: 6px;
+    background-color: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    color: var(--accent-emerald-hover);
+    font-weight: 600;
+}
+
+.note-card__date {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+}
+
+.note-card__delete-btn {
+    padding: 4px 10px;
+    border-radius: 7px;
+    border: 1px solid var(--border-default);
+    background-color: transparent;
+    color: var(--text-secondary);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.note-card__delete-btn:hover {
+    background-color: var(--danger-bg);
+    border-color: var(--danger-border);
+    color: var(--danger-text);
+}
+
+.note-card__text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-primary);
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.teacher-form-container.schedule-page-container {
+    max-width: min(1720px, 97vw);
+    width: 100%;
+    padding: 24px 28px;
+}
+
+.schedule-page-container .table-responsive {
+    width: 100%;
+    overflow-x: visible;
+}
+
+.schedule-page-container .schedule-table {
+    width: 100%;
+    table-layout: auto;
+    border-collapse: collapse;
+}
+
+.schedule-page-container .schedule-table th,
+.schedule-page-container .schedule-table td {
+    padding: 12px 10px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    vertical-align: top;
+}
+
+.schedule-page-container .grade-input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.schedule-page-container .seminar-toggle-group {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.schedule-page-container .seminar-btn {
+    padding: 6px 9px;
+    font-size: 0.78rem;
+}
+
+.btn-export {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(74, 222, 128, 0.5);
+    background: rgba(22, 163, 74, 0.25);
+    color: #dcfce7;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.btn-export:hover {
+    background: rgba(22, 163, 74, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-export:active {
+    transform: translateY(0);
+}

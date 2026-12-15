@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+
+:root {
+    --font-display: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    --bg-canvas: #0b0f17;
+    --bg-surface: #131924;
+    --bg-elevated: #192130;
+    --bg-hover: #212b3e;
+    --bg-input: #0e131d;
+
+    --border-subtle: rgba(255, 255, 255, 0.07);
+    --border-default: rgba(255, 255, 255, 0.12);
+    --border-strong: rgba(255, 255, 255, 0.22);
+
+    --text-primary: #f4f7fb;
+    --text-secondary: #a5b2c5;
+    --text-muted: #6e7c91;
+
+    --accent-emerald: #10b981;
+    --accent-emerald-hover: #34d399;
+    --accent-amber: #f59e0b;
+    --accent-glass: rgba(255, 255, 255, 0.06);
+
+    --success-bg: rgba(16, 185, 129, 0.14);
+    --success-border: rgba(16, 185, 129, 0.36);
+    --success-text: #6ee7b7;
+
+    --danger-bg: rgba(244, 63, 94, 0.14);
+    --danger-border: rgba(244, 63, 94, 0.36);
+    --danger-text: #fda4af;
+
+    --shadow-card: 0 20px 50px rgba(0, 0, 0, 0.48);
+    --shadow-sm: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+    margin: 0;
+    background:
+        radial-gradient(circle at 12% 0%, rgba(16, 185, 129, 0.08), transparent 38%),
+        radial-gradient(circle at 88% 8%, rgba(245, 158, 11, 0.06), transparent 35%),
+        var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.55;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+}
+
+a {
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: color 0.16s ease;
+}
+
+a:hover {
+    color: var(--accent-emerald-hover);
+    text-decoration: none;
+}
+
+.app-main {
+    padding: 32px 20px 56px;
+}
+
+input,
+select,
+textarea {
+    background-color: var(--bg-input);
+    color: var(--text-primary);
+    border: 1px solid var(--border-default);
+    border-radius: 10px;
+    padding: 10px 13px;
+    font-family: var(--font-sans);
+    font-size: 0.93rem;
+    outline: none;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--accent-emerald);
+    background-color: #111827;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.alert {
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.alert.success {
+    background-color: var(--success-bg);
+    color: var(--success-text);
+    border: 1px solid var(--success-border);
+}
+
+.alert.error {
+    background-color: var(--danger-bg);
+    color: var(--danger-text);
+    border: 1px solid var(--danger-border);
+}
+
+.student-meta-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    padding: 16px 20px;
+    margin-bottom: 22px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+}
+
+.student-meta-card strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    border: 1px solid var(--border-default);
+    border-radius: 12px;
+    background: var(--bg-surface);
+}
+
+table.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-surface);
+}
+
+table.schedule-table th,
+table.schedule-table td {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--border-subtle);
+    text-align: left;
+    vertical-align: top;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}
+
+table.schedule-table thead th {
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.84rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+table.schedule-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+table.schedule-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.column-subdate {
+    margin-top: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--text-muted);
+}
+
+.grade-current-value {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--accent-emerald-hover);
+    margin-bottom: 6px;
+}
+
+.grade-input {
+    width: 100%;
+    min-width: 130px;
+    font-family: var(--font-mono);
+}
+
+.student-link {
+    font-weight: 600;
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.student-link:hover {
+    color: var(--accent-emerald-hover);
+    text-decoration: none;
+}
